@@ -1,0 +1,165 @@
+@media (max-width: 767px) {
+    .site-banner {
+        flex-direction: column;
+        padding-top: 2rem;
+    }
+
+    .site-banner__media {
+        display: none;
+    }
+
+    .accreditions {
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+
+    .accreditions-card {
+        margin-bottom: 1.5rem;
+        width: 40%;
+    }
+
+    .accreditions-card__text-line {
+        font-size: 1.25rem;
+    }
+
+    .choose-school__slider {
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .choose-school__slider::-webkit-scrollbar {
+        display: none;
+    }
+
+    .choose-school__list {
+        display: flex;
+        width: max-content;
+    }
+
+    .choose-school__card {
+        flex: 0 0 min(82vw, 22rem);
+        scroll-snap-align: center;
+    }
+
+    .choose-school__pagination {
+        display: flex;
+        justify-content: center;
+        gap: 0.75rem;
+        margin-top: 1rem;
+    }
+
+    .choose-school__pagination-dot {
+        width: 0.75rem;
+        height: 0.75rem;
+        border-radius: var(--half-unit);
+        background: rgba(0, 14, 56, 0.35);
+    }
+
+    .choose-school__pagination-dot:focus-visible {
+        outline: 3px solid #005fcc;
+        outline-offset: 4px;
+    }
+
+    .preschedule {
+        padding-left: 1rem;
+    }
+
+    .preschedule .preschedule__left {
+        width: var(--full-unit);
+        text-align: var(--position-center);
+    }
+
+    .preschedule__cta {
+        margin: 0 auto;
+    }
+
+    .preschedule__right {
+        display: none;
+    }
+
+    .exhib-highlights__heading{
+        font-size: 1.25rem;
+    }
+
+    .exhib-highlights__card {
+        width: 280px;
+        height: 240px;
+        min-width: 280px;
+    }
+
+    .exhib-highlights__card-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    .exhib-highlights__card-title {
+        font-size: 1rem;
+    }
+
+    .site-footer .site-footer__top {
+        flex-wrap: wrap;
+        height: auto;
+        flex-direction: column;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1080px) {
+    .site-banner__media {
+        display: none;
+    }
+
+    .accreditions {
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: flex-start;
+    }
+
+    .accreditions-card {
+        width: 45%;
+    }
+
+    .preschedule {
+        padding-left: 1rem;
+    }
+
+    .preschedule .preschedule__left {
+        width: var(--full-unit);
+        text-align: var(--position-center);
+    }
+
+    .preschedule__cta {
+        margin: 0 auto;
+    }
+
+    .preschedule__right {
+        display: none;
+    }
+
+    .exhib-highlights__heading{
+        font-size: 1.25rem;
+    }
+
+    .exhib-highlights__card {
+        width: 280px;
+        height: 240px;
+        min-width: 280px;
+    }
+
+    .exhib-highlights__card-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    .exhib-highlights__card-title {
+        font-size: 1rem;
+    }
+
+    .site-footer .site-footer__top {
+        flex-wrap: wrap;
+        height: auto;
+        flex-direction: column;
+    }
+}
