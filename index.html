@@ -20,8 +20,8 @@
         <div class="site-header__actions">
             <button type="button" class="site-header__register" aria-label="Register Button">
                 <img class="site-header__register-button-icon" src="img/inclined-arrow.svg"
-                    alt="Register Button Icon" />
-                <p class="site-header__register-button">Register</p>
+                    alt="Register Button Icon">
+                <span class="site-header__register-button">Register</span>
             </button>
         </div>
     </header>
@@ -46,24 +46,24 @@
                 </div>
             </div>
             <div class="site-banner__media" role="presentation">
-                <img class="site-banner__media-image" src="img/banner-image1.svg" alt="Banner Image" />
-                <img class="site-banner__media-image" src="img/banner-image2.svg" alt="Banner Image" />
-                <img class="site-banner__media-image" src="img/banner-image3.svg" alt="Banner Image" />
+                <img class="site-banner__media-image" src="img/banner-image1.svg" alt="Banner Image">
+                <img class="site-banner__media-image" src="img/banner-image2.svg" alt="Banner Image">
+                <img class="site-banner__media-image" src="img/banner-image3.svg" alt="Banner Image">
             </div>
             <div class="site-banner__form-area">
                 <form class="enquiry-form" action="#" method="post">
                     <h2 class="enquiry-form__heading">Enquire Now</h2>
                     <input class="enquiry-form__field enquiry-form__field--name" name="parent-name" type="text"
                         placeholder="Parent's name" aria-label="Parent's name" pattern="^[A-Za-z]+$"
-                        autocomplete="name" />
+                        autocomplete="name">
                     <input class="enquiry-form__field enquiry-form__field--phone" name="phone-number" type="tel"
                         placeholder="Phone number" aria-label="Phone number" pattern="^[789]\d{9}$"
-                        autocomplete="tel" />
+                        autocomplete="tel">
                     <textarea class="enquiry-form__field enquiry-form__field--message"
                         placeholder="Which grades are you looking for?" aria-label="Which grades are you looking for?"
                         name="message"></textarea>
                     <button type="submit" class="enquiry-form__field enquiry-form__field--cta">
-                        <p class="enquiry-form__field-btn-text">Submit</p>
+                        <span class="enquiry-form__field-btn-text">Submit</span>
                     </button>
                 </form>
             </div>
@@ -71,56 +71,56 @@
         <section class="accreditions" aria-label="Accreditions">
             <div class="accreditions-card">
                 <img src="img/leaves-left.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--left" />
+                    class="accreditions-card__icon accreditions-card__icon--left">
                 <p class="accreditions-card__text">
                     <span class="accreditions-card__text-line">Trusted by</span>
                     <span class="accreditions-card__text-line accreditions-card__text-line--bold">1 Million+</span>
                     <span class="accreditions-card__text-line">Parents</span>
                 </p>
                 <img src="img/leaves-right.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--right" />
+                    class="accreditions-card__icon accreditions-card__icon--right">
             </div>
             <div class="accreditions-card">
                 <img src="img/leaves-left.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--left" />
+                    class="accreditions-card__icon accreditions-card__icon--left">
                 <p class="accreditions-card__text">
                     <span class="accreditions-card__text-line accreditions-card__text-line--bold">22+</span>
                     <span class="accreditions-card__text-line accreditions-card__text-line--bold">Years</span>
                     <span class="accreditions-card__text-line">Legacy</span>
                 </p>
                 <img src="img/leaves-right.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--right" />
+                    class="accreditions-card__icon accreditions-card__icon--right">
             </div>
             <div class="accreditions-card">
                 <img src="img/leaves-left.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--left" />
+                    class="accreditions-card__icon accreditions-card__icon--left">
                 <p class="accreditions-card__text">
                     <span class="accreditions-card__text-line accreditions-card__text-line--bold">500+</span>
                     <span class="accreditions-card__text-line">Participating</span>
                     <span class="accreditions-card__text-line">Schools</span>
                 </p>
                 <img src="img/leaves-right.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--right" />
+                    class="accreditions-card__icon accreditions-card__icon--right">
             </div>
             <div class="accreditions-card">
                 <img src="img/leaves-left.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--left" />
+                    class="accreditions-card__icon accreditions-card__icon--left">
                 <p class="accreditions-card__text">
                     <span class="accreditions-card__text-line accreditions-card__text-line--bold">17 Cities</span>
                     <span class="accreditions-card__text-line">Across the</span>
                     <span class="accreditions-card__text-line">Globe</span>
                 </p>
                 <img src="img/leaves-right.svg" alt="Accredition Icon"
-                    class="accreditions-card__icon accreditions-card__icon--right" />
+                    class="accreditions-card__icon accreditions-card__icon--right">
             </div>
         </section>
         <section class="schools" aria-labelledby="participating-schools-heading">
             <h2 class="schools__heading" id="participating-schools-heading">Participating Schools</h2>
             <div class="schools__marquee" tabindex="0"
-                aria-label="Participating school logos carousel. Animation pauses on hover or focus.">
+                aria-label="Participating school logos carousel. Animation pauses on hover or focus." role="slider" aria-valuenow="2">
                 <div class="schools__row schools__row--left" role="list" aria-label="Participating school logos">
                     <div class="schools__track">
-                        <div class="schools__group">
+                        <div class="schools__group" role="list">
                             <div class="schools__logo-card" role="listitem">
                                 <img class="schools__logo-image" src="img/school-type-1.svg"
                                     alt="Harrow International School logo">
@@ -241,8 +241,8 @@
             <h2 class="choose-school__heading" id="choose-school-heading">Choose the School That Fits You Best</h2>
             <div class="choose-school__slider" role="region"
                 aria-label="Best-fit school cards. Swipe horizontally on mobile.">
-                <ul class="choose-school__list" role="list">
-                    <li class="choose-school__card" id="choose-school-card-1" role="listitem">
+                <ul class="choose-school__list">
+                    <li class="choose-school__card" id="choose-school-card-1">
                         <article class="choose-school__article" aria-labelledby="choose-school-title-1">
                             <img class="choose-school__image" src="img/best-fit-school1.svg"
                                 alt="Students at a premium day school campus" loading="lazy">
@@ -254,7 +254,7 @@
                             </div>
                         </article>
                     </li>
-                    <li class="choose-school__card" id="choose-school-card-2" role="listitem">
+                    <li class="choose-school__card" id="choose-school-card-2">
                         <article class="choose-school__article" aria-labelledby="choose-school-title-2">
                             <img class="choose-school__image" src="img/best-fit-school2.svg"
                                 alt="Students walking through a boarding school campus" loading="lazy">
@@ -266,7 +266,7 @@
                             </div>
                         </article>
                     </li>
-                    <li class="choose-school__card" id="choose-school-card-3" role="listitem">
+                    <li class="choose-school__card" id="choose-school-card-3">
                         <article class="choose-school__article" aria-labelledby="choose-school-title-3">
                             <img class="choose-school__image" src="img/best-fit-school-3.svg"
                                 alt="Students learning in an international school setting" loading="lazy">
@@ -278,7 +278,7 @@
                             </div>
                         </article>
                     </li>
-                    <li class="choose-school__card" id="choose-school-card-4" role="listitem">
+                    <li class="choose-school__card" id="choose-school-card-4">
                         <article class="choose-school__article" aria-labelledby="choose-school-title-4">
                             <img class="choose-school__image" src="img/best-fit-school4.svg"
                                 alt="Students taking part in school co-curricular activities" loading="lazy">
@@ -303,48 +303,48 @@
                     aria-label="Go to Holistic Schools card"></a>
             </nav>
         </section>
-        <section class="preschedule">
+        <div class="preschedule">
             <div class="preschedule__left">
                 <p class="preschedule__content--italicized">Exciting Opportunities for Parents!</p>
                 <p class="preschedule__content--enlarged">Pre-Schedule Your School Appointments</p>
                 <p class="preschedule__content--italicized">To Avoid Rush</p>
                 <button type="button" class="preschedule__cta">
-                    <img src="img/inclined-arrow.svg" alt="Pre-Schedule Now" class="preschedule__cta-icon" />
-                    <p class="preschedule__cta-text">Pre-schedule now</p>
+                    <img src="img/inclined-arrow.svg" alt="Pre-Schedule Now" class="preschedule__cta-icon">
+                    <span class="preschedule__cta-text">Pre-schedule now</span>
                 </button>
             </div>
             <div class="preschedule__right" role="presentation">
                 <div class="presechedule__separator" role="presentation">
-                    <img src="img/sub-banner-separator.svg" alt="Banner Separator" class="preschedule__separator-img" />
+                    <img src="img/sub-banner-separator.svg" alt="Banner Separator" class="preschedule__separator-img">
                 </div>
-                <img src="img/sub-banner.svg" alt="Preschedule School Appointment" class="preschedule__banner-img" />
+                <img src="img/sub-banner.svg" alt="Preschedule School Appointment" class="preschedule__banner-img">
             </div>
-        </section>
+        </div>
         <section class="exhib-highlights">
             <h2 class="exhib-highlights__heading">What Makes This Exhibition a Must-Visit</h2>
-            <div class="exhib-highlights__card-track" role="listbox">
+            <div class="exhib-highlights__card-track" role="list">
                 <div class="exhib-highlights__card" role="listitem" id="card1" aria-labelledby="card1-desc">
-                    <img src="img/school-head.svg" alt="School Head Icon" class="exhib-highlights__card-icon" />
+                    <img src="img/school-head.svg" alt="School Head Icon" class="exhib-highlights__card-icon">
                     <p class="exhib-highlights__card-title">Interact Directly with School Heads</p>
                     <p class="exhib-highlights__card-desc" id="card1-desc">Get answers straight from the experts</p>
                 </div>
                 <div class="exhib-highlights__card" role="listitem" id="card2" aria-labelledby="card2-desc">
-                    <img src="img/curriculum.svg" alt="Curriculum Icon" class="exhib-highlights__card-icon" />
+                    <img src="img/curriculum.svg" alt="Curriculum Icon" class="exhib-highlights__card-icon">
                     <p class="exhib-highlights__card-title">Compare Curriculum & Pedagogy</p>
                     <p class="exhib-highlights__card-desc" id="card2-desc">Understand the differences between CBSE, ICSE, IB, Cambridge, Finnish & more</p>
                 </div>
                 <div class="exhib-highlights__card" role="listitem" id="card3" aria-labelledby="card3-desc">
-                    <img src="img/fee-offers.svg" alt="Fee Offers Icon" class="exhib-highlights__card-icon" />
+                    <img src="img/fee-offers.svg" alt="Fee Offers Icon" class="exhib-highlights__card-icon">
                     <p class="exhib-highlights__card-title">Get Exclusive Fee Structures & Offers </p>
                     <p class="exhib-highlights__card-desc" id="card3-desc">Access transparent information and avail offers</p>
                 </div>
                 <div class="exhib-highlights__card" role="listitem" id="card4" aria-labelledby="card4-desc">
-                    <img src="img/school-offerings.svg" alt="School Head Icon" class="exhib-highlights__card-icon" />
+                    <img src="img/school-offerings.svg" alt="School Head Icon" class="exhib-highlights__card-icon">
                     <p class="exhib-highlights__card-title">Explore Schools Offerings </p>
                     <p class="exhib-highlights__card-desc" id="card4-desc">Preview infrastructure, co-curricular, teaching methodology and culture</p>
                 </div>
                 <div class="exhib-highlights__card" role="listitem" id="card5" aria-labelledby="card5-desc">
-                    <img src="img/admission-counselling.png" alt="School Head Icon" class="exhib-highlights__card-icon" />
+                    <img src="img/admission-counselling.png" alt="School Head Icon" class="exhib-highlights__card-icon">
                     <p class="exhib-highlights__card-title">On-the-Spot Admission &amp; Counselling </p>
                     <p class="exhib-highlights__card-desc" id="card5-desc">Save time with instant applications and expert guidance</p>
                 </div>
@@ -363,11 +363,11 @@
         <div class="site-footer__top">
             <div class="site-footer__brand">
                 <img src="img/logo.svg" alt="Premier Schools Exhibition logo" class="site-footer__logo"
-                    loading="lazy" />
+                    loading="lazy">
             </div>
             <div class="site-footer__card">
                 <div class="site-footer__card-left">
-                    <img src="img/address-icon.svg" alt="Address Icon" class="site-footer__card-icon" loading="lazy" />
+                    <img src="img/address-icon.svg" alt="Address Icon" class="site-footer__card-icon" loading="lazy">
                 </div>
                 <div class="site-footer__card-right">
                     <p class="site-footer__card-title">Corporate Office:</p>
@@ -378,7 +378,7 @@
             </div>
             <div class="site-footer__card">
                 <div class="site-footer__card-left">
-                    <img src="img/address-icon.svg" alt="Address Icon" class="site-footer__card-icon" loading="lazy" />
+                    <img src="img/address-icon.svg" alt="Address Icon" class="site-footer__card-icon" loading="lazy">
                 </div>
                 <div class="site-footer__card-right">
                     <p class="site-footer__card-title">Ahmedabad Office:</p>
@@ -389,7 +389,7 @@
             </div>
             <div class="site-footer__card">
                 <div class="site-footer__card-left">
-                    <img src="img/phone-icon.svg" alt="Phone Icon" class="site-footer__card-icon" loading="lazy" />
+                    <img src="img/phone-icon.svg" alt="Phone Icon" class="site-footer__card-icon" loading="lazy">
                 </div>
                 <div class="site-footer__card-right">
                     <p class="site-footer__card-title">Call us on:</p>
@@ -405,15 +405,15 @@
                 <div class="site-footer__card-bottom">
                     <a href="javascript:;" class="site-footer__social-link" aria-label="Instagram" target="_blank">
                         <img src="img/instagram-icon.svg" alt="Instagram Icon" class="site-footer__social-icon"
-                            loading="lazy" />
+                            loading="lazy">
                     </a>
                     <a href="javascript:;" class="site-footer__social-link" aria-label="Facebook" target="_blank">
                         <img src="img/facebook-icon.svg" alt="Facebook Icon" class="site-footer__social-icon"
-                            loading="lazy" />
+                            loading="lazy">
                     </a>
                     <a href="javascript:;" class="site-footer__social-link" aria-label="Youtube" target="_blank">
                         <img src="img/youtube-icon.svg" alt="Youtube Icon" class="site-footer__social-icon"
-                            loading="lazy" />
+                            loading="lazy">
                     </a>
                 </div>
             </div>

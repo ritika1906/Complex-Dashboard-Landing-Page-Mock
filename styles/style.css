@@ -78,6 +78,7 @@ body {
     font-weight: var(--font-wt-700);
     font-size: 0.875rem;
     padding-left: 0.75rem;
+    display: var(--display-block);
     
 }
 
@@ -513,6 +514,7 @@ body {
 .preschedule__cta-text{
     text-transform: var(--text-uppercase);
     padding-right: 1rem;
+    display: var(--display-block);
 }
 
 .exhib-highlights{
