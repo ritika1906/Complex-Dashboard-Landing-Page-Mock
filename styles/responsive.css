@@ -1,7 +1,19 @@
 @media (max-width: 767px) {
+    .site-header{
+        padding: 0 1.5rem;
+    }
+
+    .site-header__logo{
+        left: 1rem;
+    }
+
     .site-banner {
         flex-direction: column;
         padding-top: 2rem;
+    }
+
+    .site-banner__heading{
+        display: none;
     }
 
     .site-banner__media {
@@ -15,7 +27,7 @@
 
     .accreditions-card {
         margin-bottom: 1.5rem;
-        width: 40%;
+        width: 100%;
     }
 
     .accreditions-card__text-line {
@@ -64,7 +76,7 @@
     }
 
     .preschedule {
-        padding-left: 1rem;
+        padding: 1rem;
     }
 
     .preschedule .preschedule__left {
@@ -78,6 +90,11 @@
 
     .preschedule__right {
         display: none;
+    }
+
+    .exhib-highlights{
+        background: var(--banner-bg);
+        height: 580px;
     }
 
     .exhib-highlights__heading{
@@ -103,6 +120,10 @@
         flex-wrap: wrap;
         height: auto;
         flex-direction: column;
+    }
+
+    .site-footer__bottom{
+        padding: 0 1rem;
     }
 }
 
@@ -136,6 +157,11 @@
 
     .preschedule__right {
         display: none;
+    }
+
+    .exhib-highlights{
+        background: var(--banner-bg);
+        height: 580px;
     }
 
     .exhib-highlights__heading{
