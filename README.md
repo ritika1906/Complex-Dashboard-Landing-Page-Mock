@@ -8,3 +8,5 @@ The Project contains a primary demonstration of my experience and expertise on t
 7. Page is facilitated to be device-friendly(responsive) using CSS flexbox, CSS-grids and CSS media queries (responsive.css), covering most of the breakpoints but a few of them are still "Under Construction"
 8. The output visible to you is the outcome of having invested 12-13 working hours non-stop
 9. All user-input capturing elements and animated sections (to reflect on information perfectly) are made accessible via keyboard tab key navigation
+10. Basic Accessibility Evaluation Check Passed on Mozilla Firefox Accessibility Inspector (**excedpt for contrast ratio issues on text over image cards, but since they are designed t be like that, can't do much about it, however a suggestion to put text grid completely out of and below the image grid in the same card)
+11. Cross Browser Compatibility checked for chrome, firefox and microsoft edge browser - output reflecting consistent and fine
